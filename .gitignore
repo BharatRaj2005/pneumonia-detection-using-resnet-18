@@ -1,0 +1,123 @@
+# ───────────────────────────────────────────
+# Dataset
+# ───────────────────────────────────────────
+dataset/
+__MACOSX/
+
+# ───────────────────────────────────────────
+# Trained model weights
+# ───────────────────────────────────────────
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.safetensors
+
+# ───────────────────────────────────────────
+# Python bytecode & cache
+# ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ───────────────────────────────────────────
+# Build / packaging artefacts
+# ───────────────────────────────────────────
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ───────────────────────────────────────────
+# Virtual environments
+# ───────────────────────────────────────────
+venv/
+venv311/
+env/
+ENV/
+.venv/
+.env/
+
+# ───────────────────────────────────────────
+# Streamlit
+# ───────────────────────────────────────────
+.streamlit/
+
+# ───────────────────────────────────────────
+# Jupyter / IPython
+# ───────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ───────────────────────────────────────────
+# Testing & type checking
+# ───────────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.tox/
+htmlcov/
+.coverage
+coverage.xml
+
+# ───────────────────────────────────────────
+# IDE / editor
+# ───────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ───────────────────────────────────────────
+# Evaluation outputs
+# ───────────────────────────────────────────
+confusion_matrix.png
+roc_curve.png
+*.png
+*.jpg
+*.jpeg
+!assets/sample_images/*.jpg
+!assets/sample_images/*.jpeg
+!assets/sample_images/*.png
+
+# ───────────────────────────────────────────
+# Logs
+# ───────────────────────────────────────────
+*.log
+logs/
+
+# ───────────────────────────────────────────
+# Environment / secrets
+# ───────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ───────────────────────────────────────────
+# OS artefacts
+# ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ───────────────────────────────────────────
+# Torch compile / inductor cache
+# ───────────────────────────────────────────
+torch_compile_debug/
+__inductor_cache/
